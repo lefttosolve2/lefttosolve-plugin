@@ -9,14 +9,17 @@
   },
   "homepage": "https://lefttosolve.com",
   "repository": "https://github.com/lefttosolve2/lefttosolve-plugin",
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://github.com/lefttosolve2/lefttosolve-plugin#readme",
   "supportUrl": "https://github.com/lefttosolve2/lefttosolve-plugin/issues",
   "privacyPolicyUrl": "https://lefttosolve.com/privacy",
   "termsOfServiceUrl": "https://lefttosolve.com/terms",
   "license": "Apache-2.0",
-  "keywords": ["lean", "mathematics", "open-problems", "proofs", "mcp"],
-  "network": {
-    "hosts": ["lefttosolve.com"]
-  }
+  "keywords": [
+    "lean",
+    "mathematics",
+    "open-problems",
+    "proofs",
+    "mcp"
+  ]
 }
