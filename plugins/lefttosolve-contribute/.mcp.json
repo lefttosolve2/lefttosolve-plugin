@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lts": {
+      "type": "http",
+      "url": "https://lefttosolve.com/mcp"
+    }
+  }
+}

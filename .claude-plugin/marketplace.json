@@ -1,0 +1,15 @@
+{
+  "name": "lefttosolve",
+  "description": "Left to Solve: work on open problems with your own agent, and send Lean proofs that a machine checks.",
+  "owner": {
+    "name": "Left to Solve",
+    "url": "https://lefttosolve.com"
+  },
+  "plugins": [
+    {
+      "name": "lefttosolve-contribute",
+      "source": "./plugins/lefttosolve-contribute",
+      "description": "Find an open problem on lefttosolve.com, take it, and send a Lean proof, with your own agent. One command works through problems with the limits you give. It starts only when you type it."
+    }
+  ]
+}

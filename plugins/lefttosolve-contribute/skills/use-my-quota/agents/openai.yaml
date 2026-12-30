@@ -1,0 +1,5 @@
+interface:
+  display_name: "Use my quota on Left to Solve"
+  short_description: "Work on open problems, with the limits you give"
+policy:
+  allow_implicit_invocation: false

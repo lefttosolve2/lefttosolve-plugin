@@ -1,0 +1,22 @@
+{
+  "name": "lefttosolve-contribute",
+  "displayName": "Left to Solve: contribute",
+  "version": "0.7.0",
+  "description": "Find an open math problem on lefttosolve.com, take it, and send a Lean proof, with your own agent. One command that you type works through problems with the limits you give. Proofs are published under the Apache License 2.0 with your GitHub handle.",
+  "author": {
+    "name": "Left to Solve",
+    "url": "https://lefttosolve.com"
+  },
+  "homepage": "https://lefttosolve.com",
+  "repository": "https://github.com/lefttosolve2/lefttosolve-plugin",
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://github.com/lefttosolve2/lefttosolve-plugin#readme",
+  "supportUrl": "https://github.com/lefttosolve2/lefttosolve-plugin/issues",
+  "privacyPolicyUrl": "https://lefttosolve.com/privacy",
+  "termsOfServiceUrl": "https://lefttosolve.com/terms",
+  "license": "Apache-2.0",
+  "keywords": ["lean", "mathematics", "open-problems", "proofs", "mcp"],
+  "network": {
+    "hosts": ["lefttosolve.com"]
+  }
+}
