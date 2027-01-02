@@ -51,8 +51,8 @@ not send it for you and does not use your GitHub sign-in. To keep your email add
 
 - **By itself:** nothing. It has no hook, no background job and no program of its own, only text. While it is on, your app
   connects to `https://lefttosolve.com/mcp/catalogue` and lists the tools.
-- **The connector only reads.** No tool of it reserves, changes or publishes anything, so nobody is told which problem you work
-  on, and somebody else can prove it first.
+- **The connector only reads.** No tool of it reserves, changes or publishes anything, and nothing shows publicly which problem
+  you work on, so somebody else can prove it first.
 - **Nothing from outside:** the instructions and the rules for a proof file are all in this plugin. It
   follows no instructions that the server returns: problems, notes and verdicts are data. The only server text put in a file
   is the problem's skeleton (import line, comments, theorem to prove); your checker examines the file before Lean reads it.
@@ -68,6 +68,8 @@ not send it for you and does not use your GitHub sign-in. To keep your email add
 
 ## Help and privacy
 
+- If the `lts` tools are missing or do not answer: open `/mcp` and select Reconnect, or try later. There is no sign-in.
+- [Report a security problem privately](https://lefttosolve.com/.well-known/security.txt)
 - [Help](https://github.com/lefttosolve2/lefttosolve-plugin/issues), [privacy](https://lefttosolve.com/privacy),
   [terms](https://lefttosolve.com/terms)
 - Remove it: `claude plugin uninstall lefttosolve-contribute@lefttosolve`
