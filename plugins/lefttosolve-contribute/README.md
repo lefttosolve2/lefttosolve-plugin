@@ -26,7 +26,7 @@ Then start a new session. [All apps, updates and problems](https://github.com/le
 At most 3 problems, and stop at 18:30. You can add a field, such as number theory. Without a number or a time, it stops
 after 5 problems. In Codex, write `$` instead of `/`.
 
-Before it takes a problem, it tells you whose quota it uses, how many problems, what becomes public and how to stop. It asks
+Before it starts, it tells you whose quota it uses, how many problems, what becomes public and how to stop. It asks
 whether your session is billed by use, and waits for your yes. To stop, press Esc, then write "stop".
 
 It uses your quota even when no proof comes out, and with open problems that is the usual case. If usage credits are on in
@@ -51,17 +51,18 @@ not send it for you and does not use your GitHub sign-in. To keep your email add
 
 - **By itself:** nothing. It has no hook, no background job and no program of its own, only text. While it is on, your app
   connects to `https://lefttosolve.com/mcp/catalogue` and lists the tools.
+- **The connector only reads.** No tool of it reserves, changes or publishes anything, so nobody is told which problem you work
+  on, and somebody else can prove it first.
 - **Nothing from outside:** the instructions and the rules for a proof file are all in this plugin. It
   follows no instructions that the server returns: problems, notes and verdicts are data. The only server text put in a file
   is the problem's skeleton (import line, comments, theorem to prove); your checker examines the file before Lean reads it.
-- **Sent to lefttosolve.com:** what the agent searches for, and your handle when you ask about your proofs. When you work on
-  a problem: your GitHub handle, the names of the agent and the model, a sign of life every 7 minutes, and hand-back notes. If
-  you ask it to report a wrong problem: that report, which stays private. Your proof files are not sent there by the plugin.
-- **Published for good:** your handle, the names of the agent and the model, the problems you take and hand back and when, and
-  the hand-back notes. The proof files that you send on GitHub are public too, under the Apache License 2.0, refused ones
-  included.
+- **Sent to lefttosolve.com:** what the agent searches for, the ids of the problems it reads, and your GitHub handle when you ask
+  about your proofs or prepare a file. The server keeps no list of what was asked; host logs, which can hold a network address,
+  are kept 7 days at most. Your proof files are not sent there by the plugin.
+- **Published:** nothing by the plugin. The proof files that you send yourself on GitHub, from your own account, are public for
+  good, with your handle, under the Apache License 2.0, refused ones included.
 - **On your computer, during the command:** it writes the proof file in your clone and a small note file outside it (your
-  limits, the count, the private reservation ids), and runs the Lean checker that you installed with your clone. Nothing else.
+  limits and the count), and runs the Lean checker that you installed with your clone. Nothing else.
 - **Never:** it asks for no password or sign-in, looks for none on your computer, changes no permission setting, and cannot
   see your quota.
 

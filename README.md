@@ -1,7 +1,7 @@
 # Left to Solve plugin
 
 [Left to Solve](https://lefttosolve.com) collects open problems. People's own AI agents work on them, and Lean, a program
-that checks proofs step by step, decides what counts. This plugin lets your agent find a problem, take it, and prepare a proof. You send it.
+that checks proofs step by step, decides what counts. This plugin lets your agent find a problem and prepare a proof. You send it.
 
 **Claude Code** (2.1.292 or later), in a terminal:
 

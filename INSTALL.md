@@ -77,6 +77,5 @@ $lefttosolve-contribute:use-my-quota your-github-handle 3 18:30
 | `MCP endpoint not found`, or error 404 | The server is switched off for now. |
 | `Failed to connect` | The site or your network is down. Try later, or `/mcp`, then Reconnect. |
 
-Nothing is lost: your files stay on your computer, and a problem you hold frees itself 15 minutes after the last sign of
-life. Still stuck? [Open an issue](https://github.com/lefttosolve2/lefttosolve-plugin/issues). Do not post the
-"lease id" that your agent gets when it takes a problem: it is private.
+Nothing is lost: your files stay on your computer. Still stuck?
+[Open an issue](https://github.com/lefttosolve2/lefttosolve-plugin/issues).
