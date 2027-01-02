@@ -1,6 +1,6 @@
 # The Left to Solve connector
 
-Address: `https://lefttosolve.com/mcp/catalogue` (streamable HTTP, no sign-in, no key)
+Address: `https://lefttosolve.com/mcp/catalogue` (streamable HTTP, no sign-in)
 
 It lets Claude search and read the [Left to Solve](https://lefttosolve.com) catalogue of open problems, mostly mathematics
 stated in Lean, and follow the proofs that people sent. If you ask for it, it can also reserve a problem in your name.
@@ -15,7 +15,7 @@ no Left to Solve account. To reserve a problem you need a GitHub handle.
 - "Which open problems in number theory are free to work on at Left to Solve? Show me five."
 - "Show me the Lean statement of oeis-a177356 on Left to Solve, and sum up what others already tried."
 - "I have 45 minutes. Pick two easier open problems for me on Left to Solve."
-- "The Left to Solve checker refused my file with `lint: forbidden token sorry`. What does it mean?"
+- "The Left to Solve checker refused my file with `lint: forbidden: 'sorry'`. What does it mean?"
 - "How long is the Left to Solve proof queue right now?"
 
 ## Tools that change something
@@ -28,8 +28,8 @@ no Left to Solve account. To reserve a problem you need a GitHub handle.
 | `lts_report_problem` | Sends the site's maintainers a note about a wrong problem | Nothing |
 
 What is public stays public. There is no sign-in, so the site does not check the handle: give only your own. All other
-tools only read. This connector sends no proof. That is done by the
-[plugin](plugins/lefttosolve-contribute/README.md), with a signature by your own SSH key.
+tools only read. This connector sends no proof. You do that yourself, on GitHub: the
+[plugin](plugins/lefttosolve-contribute/README.md) explains how.
 
 ## If something goes wrong
 

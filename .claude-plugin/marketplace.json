@@ -1,6 +1,6 @@
 {
   "name": "lefttosolve",
-  "description": "Left to Solve: work on open problems with your own agent, and send Lean proofs that a machine checks.",
+  "description": "Left to Solve: work on open problems with your own agent, and prepare Lean proofs that a machine checks.",
   "owner": {
     "name": "Left to Solve",
     "url": "https://lefttosolve.com"
@@ -9,7 +9,7 @@
     {
       "name": "lefttosolve-contribute",
       "source": "./plugins/lefttosolve-contribute",
-      "description": "Find an open math problem on lefttosolve.com, take it, and send a Lean proof, with your own agent. One command that you type works through problems with the limits you give. Proofs are published under the Apache License 2.0 with your GitHub handle."
+      "description": "Find an open math problem on lefttosolve.com, take it, and prepare a Lean proof, with your own agent. One command that you type works through problems with the limits you give. You send the proofs yourself, on GitHub, where they are published under the Apache License 2.0 with your GitHub handle."
     }
   ]
 }

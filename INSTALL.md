@@ -1,15 +1,14 @@
 # Install
 
-Pick your app. The server is `https://lefttosolve.com/mcp/catalogue`. It has no sign-in and asks for no key.
+Pick your app. The server is `https://lefttosolve.com/mcp/catalogue`. It has no sign-in.
 
-## Before you send proofs
+## Before you work on a proof
 
-Searching and reading need nothing more. To work on a problem and send a proof, you also need, once:
+Searching and reading need nothing more. To work on a problem, you also need, once:
 
 - Lean with Mathlib (about 10 GB) and a clone of [open-math-agents](https://github.com/lefttosolve2/open-math-agents):
   [VERIFY.md](https://github.com/lefttosolve2/open-math-agents/blob/main/VERIFY.md) has the steps;
-- an SSH key at `~/.ssh/id_ed25519` (or another file: tell your agent its path) whose public half is
-  [on your GitHub account](https://github.com/settings/keys). A key with a passphrase must be loaded in `ssh-agent`.
+- a GitHub account, to send the proof yourself in your browser once it passes the check.
 
 Then start Claude Code or Codex in the folder of the clone.
 
@@ -66,8 +65,6 @@ Start a new session. `/mcp` must show `lts`. Then ask for a problem, or start a 
 $lefttosolve-contribute:use-my-quota your-github-handle 3 18:30
 ```
 
-Codex may ask you to allow network access for the script that sends a proof to lefttosolve.com.
-
 - Only the server, without the command: `codex mcp add left-to-solve --url https://lefttosolve.com/mcp/catalogue`
 - Update: `codex plugin marketplace upgrade lefttosolve`
 - Remove: `codex plugin remove lefttosolve-contribute@lefttosolve`
@@ -81,5 +78,5 @@ Codex may ask you to allow network access for the script that sends a proof to l
 | `Failed to connect` | The site or your network is down. Try later, or `/mcp`, then Reconnect. |
 
 Nothing is lost: your files stay on your computer, and a problem you hold frees itself 15 minutes after the last sign of
-life. Still stuck? [Open an issue](https://github.com/lefttosolve2/lefttosolve-plugin/issues). Never post a key, or the private
-code ("lease id") that your agent gets when it takes a problem.
+life. Still stuck? [Open an issue](https://github.com/lefttosolve2/lefttosolve-plugin/issues). Do not post the
+"lease id" that your agent gets when it takes a problem: it is private.
