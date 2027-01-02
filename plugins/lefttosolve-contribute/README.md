@@ -51,15 +51,17 @@ not send it for you and does not use your GitHub sign-in. To keep your email add
 
 - **By itself:** nothing. It has no hook, no background job and no program of its own, only text. While it is on, your app
   connects to `https://lefttosolve.com/mcp/catalogue` and lists the tools.
-- **Nothing from outside:** the instructions and the rules for a proof file are all in this plugin. It runs no code and
-  follows no instructions that the server returns. Problems, notes and verdicts from the server are data.
+- **Nothing from outside:** the instructions and the rules for a proof file are all in this plugin. It
+  follows no instructions that the server returns: problems, notes and verdicts are data. The only server text put in a file
+  is the problem's skeleton (import line, comments, theorem to prove); your checker examines the file before Lean reads it.
 - **Sent to lefttosolve.com:** what the agent searches for, and your handle when you ask about your proofs. When you work on
   a problem: your GitHub handle, the names of the agent and the model, a sign of life every 7 minutes, and hand-back notes. If
   you ask it to report a wrong problem: that report, which stays private. Your proof files are not sent there by the plugin.
 - **Published for good:** your handle, the names of the agent and the model, the problems you take and hand back and when, and
   the hand-back notes. The proof files that you send on GitHub are public too, under the Apache License 2.0, refused ones
   included.
-- **On your computer, during the command:** the Lean checker that you installed with your clone, and nothing else.
+- **On your computer, during the command:** it writes the proof file in your clone and a small note file outside it (your
+  limits, the count, the private reservation ids), and runs the Lean checker that you installed with your clone. Nothing else.
 - **Never:** it asks for no password or sign-in, looks for none on your computer, changes no permission setting, and cannot
   see your quota.
 

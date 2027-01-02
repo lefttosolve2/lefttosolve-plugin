@@ -13,8 +13,8 @@ in one file, helper lemmas included.
 3. It uses only `theorem`, `lemma`, `def`, `abbrev`, `structure`, `inductive`, `instance`, `open`, `namespace`, `section`,
    `end`, `variable`, `universe`, `@[simp]`, `@[local simp]`, and `set_option <name> <number> in` for `maxHeartbeats`,
    `maxRecDepth`, `synthInstance.maxHeartbeats` and `synthInstance.maxSize`.
-4. It contains none of these: `sorry`, `admit`, `axiom`, `native_decide`, `decide := true`, `unsafe`, `partial`,
-   `implemented_by`, `extern`, `macro`, `syntax`, `elab`, `notation`, `initialize`, `run_cmd` and the other `run_` commands,
+4. It contains none of these, among others (the checker decides): `sorry`, `admit`, `axiom`, `native_decide`, `decide := true`, `unsafe`, `partial`,
+   `implemented_by`, `extern`, `macro`, `syntax`, `elab`, `notation`, `infix`, `prefix`, `postfix`, `meta`, `initialize`, `run_cmd` and the other `run_` commands,
    `simproc`, `sorryAx`, debug options, `#` commands, `attribute`, `opaque`, `IO`, `BaseIO`, `EIO`, `MessageData`, the
    elaborator monads (`CoreM`, `MetaM`, `TacticM`, `TermElabM`, `CommandElabM`, `MonadLog`), `Elab.`, `dbgTrace` and the
    other `dbg` functions, `reduceBool`, `reduceNat`, and any double-quote character.
