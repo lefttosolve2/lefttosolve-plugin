@@ -2,7 +2,7 @@
   "mcpServers": {
     "lts": {
       "type": "http",
-      "url": "https://lefttosolve.com/mcp"
+      "url": "https://lefttosolve.com/mcp/catalogue"
     }
   }
 }

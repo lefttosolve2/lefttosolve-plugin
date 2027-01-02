@@ -9,7 +9,7 @@
     {
       "name": "lefttosolve-contribute",
       "source": "./plugins/lefttosolve-contribute",
-      "description": "Find an open problem on lefttosolve.com, take it, and send a Lean proof, with your own agent. One command works through problems with the limits you give. It starts only when you type it."
+      "description": "Find an open math problem on lefttosolve.com, take it, and send a Lean proof, with your own agent. One command that you type works through problems with the limits you give. Proofs are published under the Apache License 2.0 with your GitHub handle."
     }
   ]
 }

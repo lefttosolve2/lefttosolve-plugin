@@ -16,7 +16,7 @@ codex plugin marketplace add lefttosolve2/lefttosolve-plugin
 codex plugin add lefttosolve-contribute@lefttosolve
 ```
 
-**Claude apps** (web, desktop, phone): add a custom connector with the address `https://lefttosolve.com/mcp`.
+**Claude apps** (web, desktop, phone): add a custom connector with the address `https://lefttosolve.com/mcp/catalogue`.
 
 [INSTALL.md](INSTALL.md) has the steps for each one, how to update and remove it, and what to do if it does not connect.
 What the plugin runs, sends and publishes is in [its own README](plugins/lefttosolve-contribute/README.md).
